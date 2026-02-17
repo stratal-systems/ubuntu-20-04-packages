@@ -1,0 +1,131 @@
+### Generic ###
+
+# VIM
+*.sw*
+*.vim*
+*.obsession*
+
+# misc. garbage
+*.bak
+*.old*
+~*
+*~
+-
+tmo
+*.tmp
+
+# XDG stuff
+.Trash-*
+
+# Damn you steve jobs!!!!
+.DS_Store
+
+# Damn you bill gates!!!!
+$RECYCLE.BIN
+System Volume Information
+*.dll
+
+# vscope
+.vscode/*
+*.code-workspace
+.history/
+
+# potential credentials
+*.pem
+*.secret
+*.key
+**/credentials.json
+**/client_secrets.json
+**/client_secret.json
+*creds*
+*.dat
+*password*
+*.httr-oauth*
+*.env
+!*.sample.env
+
+# C/C++
+*.o
+*.out
+*.a
+*.so
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.clirope
+*.egg-info
+build
+dist
+coverage.json
+htmlcov
+*.spec
+.coverage
+.ipynb_checkpoints
+venv*
+
+# Archives
+*.zip
+*.tar
+*.rar
+*.tar.*
+*.tzst
+*.tgz
+*.txz
+*.zst
+*.gz
+
+# Multimedia
+*.xcf
+*.svg
+*.jpg
+*.jpeg
+*.png
+*.avif
+*.gif
+*.pdf
+*.gv
+!img/*.jpg
+!img/*.png
+!img/*.svg
+!img/*.gv
+
+# CMake
+
+CMakeCache.txt
+CMakeFiles
+cmake_install.cmake
+*.cmake
+.cmake
+.skbuild-info.json
+CMakeInit.txt
+
+# Rust
+
+target
+
+# Godot
+
+.godot/
+/android/
+
+### Project-specific ###
+
+# git annex symlinks
+!pkg/*/upstream/*.tar.gz
+pkg/*/build
+pkg/*.changes
+pkg/*.buildinfo
+pkg/*.deb
+pkg/*/debian/*.debhelper.log
+pkg/*/debian/*.substvars
+pkg/*/debian/files
+
+pkg/libhdf5-static-pic/debian/libhdf5-static-pic
+pkg/libgsl-static-pic/debian/libgsl-static-pic
+
+
+
+
+

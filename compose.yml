@@ -1,0 +1,16 @@
+services:
+  dev:
+    init: true
+    hostname: stratal-ub-dev
+    build: .
+    volumes:
+      - /dev/null:/play/compose.yml:ro
+      - /dev/null:/play/Dockerfile:ro
+      - .:/play
+      #- /lib/modules:/lib/modules:ro
+
+    working_dir: /play
+    stdin_open: true
+    tty: true
+    command: sleep 99999999
+

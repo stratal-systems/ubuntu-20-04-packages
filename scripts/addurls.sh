@@ -10,10 +10,10 @@ git annex addurl --relaxed --raw \
 	--file \
 	pkg/libgsl-static-pic/upstream/gsl-2.5.tar.gz
 
-git annex addurl --relaxed --raw \
-	https://github.com/Kitware/CMake/releases/download/v4.2.3/cmake-4.2.3-linux-x86_64.tar.gz \
-	--file \
-	bindep/cmake-4.2.3-linux-x86_64.tar.gz 
+#git annex addurl --no-check-gitignore --relaxed --raw \
+#	https://github.com/Kitware/CMake/releases/download/v4.2.3/cmake-4.2.3-linux-x86_64.tar.gz \
+#	--file \
+#	bindep/cmake-4.2.3-linux-x86_64.tar.gz 
 
 git annex get .
 

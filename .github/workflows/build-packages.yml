@@ -65,8 +65,8 @@ jobs:
 
       - name: Build packages
         run: |
-          chmod +x ./build-packages.sh
-          ./build-packages.sh
+          chmod +x ./scripts/build-packages.sh
+          ./scripts/build-packages.sh
 
       - name: List built packages (debug)
         run: ls -lah pkg
